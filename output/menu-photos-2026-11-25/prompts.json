@@ -1,0 +1,413 @@
+{
+  "title": "Кафе Ялта — фотографии меню",
+  "generated": "2026-11-25",
+  "mode": "built-in image_gen",
+  "style": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.",
+  "items": [
+    {
+      "id": 1,
+      "folder": "01-kholodnye-zakuski",
+      "category": "Холодные закуски",
+      "name": "Капуста по-гурийски",
+      "filename": "01-kapusta-po-guriyski.png",
+      "subject": "Georgian Gurian pickled cabbage, chunky layers stained magenta by beetroot, a few beetroot pieces, garlic and celery leaves.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Subject: Georgian Gurian pickled cabbage (капуста по-гурийски), chunky layers and wedges of cabbage naturally stained rich magenta pink by beetroot, a few beetroot pieces, discreet garlic and celery leaves, a modest restaurant appetizer portion. Matching series art direction: warm ivory matte ceramic plate with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, plate fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background."
+    },
+    {
+      "id": 2,
+      "folder": "01-kholodnye-zakuski",
+      "category": "Холодные закуски",
+      "name": "Малосольные огурцы",
+      "filename": "02-malosolnye-ogurtsy.png",
+      "subject": "Lightly salted crisp green cucumbers, several small whole cucumbers and lengthwise halves, fresh dill and a couple of garlic slivers. Natural green skin, moist pale green interior, no creamy dressing.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Lightly salted crisp green cucumbers, several small whole cucumbers and lengthwise halves, fresh dill and a couple of garlic slivers. Natural green skin, moist pale green interior, no creamy dressing."
+    },
+    {
+      "id": 3,
+      "folder": "01-kholodnye-zakuski",
+      "category": "Холодные закуски",
+      "name": "Аджапсандали",
+      "filename": "03-adzhapsandali.png",
+      "subject": "Georgian ajapsandali vegetable appetizer, rustic tender chunks of eggplant, red bell peppers, tomatoes and onions, fresh cilantro, lightly glossy vegetable stew served as a small mound in a shallow bowl, no meat.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Georgian ajapsandali vegetable appetizer, rustic tender chunks of eggplant, red bell peppers, tomatoes and onions, fresh cilantro, lightly glossy vegetable stew served as a small mound in a shallow bowl, no meat."
+    },
+    {
+      "id": 4,
+      "folder": "01-kholodnye-zakuski",
+      "category": "Холодные закуски",
+      "name": "Магаданские креветки — 100 г",
+      "filename": "04-magadanskie-krevetki.png",
+      "subject": "A modest 100 gram appetizer portion of small cold-water Magadan shrimp, approximately six small cooked pink-red shrimp served whole shell-on with heads, natural shrimp anatomy and curled tails, a small lemon wedge.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: A modest 100 gram appetizer portion of small cold-water Magadan shrimp, approximately six small cooked pink-red shrimp served whole shell-on with heads, natural shrimp anatomy and curled tails, a small lemon wedge."
+    },
+    {
+      "id": 5,
+      "folder": "01-kholodnye-zakuski",
+      "category": "Холодные закуски",
+      "name": "Сырное ассорти",
+      "filename": "05-syrnoe-assorti.png",
+      "subject": "Georgian cheese assortment, natural ivory slices of suluguni, crumbly pale Imeretian cheese and a small amount of golden smoked suluguni, several distinct cuts arranged neatly. No blue cheese, no charcuterie.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Georgian cheese assortment, natural ivory slices of suluguni, crumbly pale Imeretian cheese and a small amount of golden smoked suluguni, several distinct cuts arranged neatly. No blue cheese, no charcuterie."
+    },
+    {
+      "id": 6,
+      "folder": "02-salaty",
+      "category": "Салаты",
+      "name": "Овощной салат по-грузински с кахетинским маслом",
+      "filename": "06-salat-s-kakhetinskim-maslom.png",
+      "subject": "Georgian tomato and cucumber salad with Kakhetian unrefined sunflower oil: ripe tomato wedges, crisp cucumber chunks, thin red onion and fresh herbs, glistening clear golden oil dressing. No walnuts, no cheese, no lettuce.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Georgian tomato and cucumber salad with Kakhetian unrefined sunflower oil: ripe tomato wedges, crisp cucumber chunks, thin red onion and fresh herbs, glistening clear golden oil dressing. No walnuts, no cheese, no lettuce."
+    },
+    {
+      "id": 7,
+      "folder": "02-salaty",
+      "category": "Салаты",
+      "name": "Овощной салат по-грузински с орехами",
+      "filename": "07-salat-s-orekhami.png",
+      "subject": "Georgian tomato cucumber salad with walnuts: ripe tomato wedges, cucumber chunks, thin red onion and fresh cilantro, lightly dressed in coarse ground walnut dressing with a few visible walnut pieces. No cheese, no lettuce.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Georgian tomato cucumber salad with walnuts: ripe tomato wedges, cucumber chunks, thin red onion and fresh cilantro, lightly dressed in coarse ground walnut dressing with a few visible walnut pieces. No cheese, no lettuce."
+    },
+    {
+      "id": 8,
+      "folder": "02-salaty",
+      "category": "Салаты",
+      "name": "Крымские помидоры с ялтинским луком",
+      "filename": "08-krymskie-pomidory.png",
+      "subject": "Juicy irregular ripe pink-red Crimean tomatoes cut in generous wedges, thin sweet purple Yalta onion crescents, light golden oil and just a few basil leaves. The tomatoes and purple onions are the focus, no cucumber or cheese.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Juicy irregular ripe pink-red Crimean tomatoes cut in generous wedges, thin sweet purple Yalta onion crescents, light golden oil and just a few basil leaves. The tomatoes and purple onions are the focus, no cucumber or cheese."
+    },
+    {
+      "id": 9,
+      "folder": "02-salaty",
+      "category": "Салаты",
+      "name": "Салат «Гурзуф» с хрустящими баклажанами и помидорами",
+      "filename": "09-salat-gurzuf.png",
+      "subject": "Gurzuf salad with crisp fried eggplant and ripe tomatoes: golden brown craggy crunchy eggplant chunks with creamy pale centers, red tomato wedges, a few fresh cilantro leaves, light glossy dressing. Eggplant texture clearly crisp not stewed, no cheese.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Gurzuf salad with crisp fried eggplant and ripe tomatoes: golden brown craggy crunchy eggplant chunks with creamy pale centers, red tomato wedges, a few fresh cilantro leaves, light glossy dressing. Eggplant texture clearly crisp not stewed, no cheese."
+    },
+    {
+      "id": 10,
+      "folder": "02-salaty",
+      "category": "Салаты",
+      "name": "Цезарь с курицей",
+      "filename": "10-tsezar-s-kuritsey.png",
+      "subject": "Chicken Caesar salad: crisp romaine lettuce, sliced grilled chicken breast with light grill marks, golden croutons, parmesan shavings and light creamy Caesar dressing. Recognizable generous grilled chicken slices. No shrimp.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Chicken Caesar salad: crisp romaine lettuce, sliced grilled chicken breast with light grill marks, golden croutons, parmesan shavings and light creamy Caesar dressing. Recognizable generous grilled chicken slices. No shrimp."
+    },
+    {
+      "id": 11,
+      "folder": "02-salaty",
+      "category": "Салаты",
+      "name": "Цезарь с креветками",
+      "filename": "11-tsezar-s-krevetkami.png",
+      "subject": "Shrimp Caesar salad: crisp romaine lettuce, five plump peeled cooked shrimp, golden croutons, parmesan shavings and light creamy Caesar dressing. Shrimp distinctly visible, realistic anatomy, no chicken.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Shrimp Caesar salad: crisp romaine lettuce, five plump peeled cooked shrimp, golden croutons, parmesan shavings and light creamy Caesar dressing. Shrimp distinctly visible, realistic anatomy, no chicken."
+    },
+    {
+      "id": 12,
+      "folder": "03-goryachie-zakuski",
+      "category": "Горячие закуски",
+      "name": "Жареный сулугуни с ягодным соусом",
+      "filename": "12-zhareny-suluguni.png",
+      "subject": "Three pieces of pan-fried suluguni cheese with golden crisp crust, one cut piece reveals soft white cheese inside, small berry sauce pool beside the cheese. Berry sauce dark red with natural texture, no meat.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Three pieces of pan-fried suluguni cheese with golden crisp crust, one cut piece reveals soft white cheese inside, small berry sauce pool beside the cheese. Berry sauce dark red with natural texture, no meat."
+    },
+    {
+      "id": 13,
+      "folder": "03-goryachie-zakuski",
+      "category": "Горячие закуски",
+      "name": "Долма из говядины",
+      "filename": "13-dolma-iz-govyadiny.png",
+      "subject": "Six neat beef dolma rolls wrapped in olive-green grape leaves, one roll cut to reveal cooked minced beef and rice, lightly glossy leaves, very small dollop of plain white yogurt beside them. No cabbage rolls.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Six neat beef dolma rolls wrapped in olive-green grape leaves, one roll cut to reveal cooked minced beef and rice, lightly glossy leaves, very small dollop of plain white yogurt beside them. No cabbage rolls."
+    },
+    {
+      "id": 14,
+      "folder": "03-goryachie-zakuski",
+      "category": "Горячие закуски",
+      "name": "Черноморские мидии в сливочно-чесночном соусе",
+      "filename": "14-chernomorskie-midii.png",
+      "subject": "Black Sea mussels in creamy garlic sauce, open natural dark mussel shells with orange mussel meat, shallow cream-colored garlic sauce, a little finely chopped parsley, warm ivory wide shallow bowl with cobalt blue rim. Realistic shells, no pasta.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Black Sea mussels in creamy garlic sauce, open natural dark mussel shells with orange mussel meat, shallow cream-colored garlic sauce, a little finely chopped parsley, warm ivory wide shallow bowl with cobalt blue rim. Realistic shells, no pasta."
+    },
+    {
+      "id": 15,
+      "folder": "04-supy",
+      "category": "Супы",
+      "name": "Куриный суп с домашней лапшой",
+      "filename": "15-kuriny-sup-s-lapshoy.png",
+      "subject": "Homemade chicken noodle soup in a deep ivory bowl with thin cobalt rim, clear golden broth, pale tender chicken pieces, irregular handmade egg noodles, small carrot slices and a little fresh dill. Broth clear not creamy.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Homemade chicken noodle soup in a deep ivory bowl with thin cobalt rim, clear golden broth, pale tender chicken pieces, irregular handmade egg noodles, small carrot slices and a little fresh dill. Broth clear not creamy."
+    },
+    {
+      "id": 16,
+      "folder": "04-supy",
+      "category": "Супы",
+      "name": "Борщ со сметаной",
+      "filename": "16-borshch-so-smetanoy.png",
+      "subject": "Traditional ruby-red beetroot borscht, visible beet and cabbage shreds and vegetables in a deep ivory bowl with thin cobalt rim, a neat spoonful of white sour cream in the center and a little fresh dill. No bread on side.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Traditional ruby-red beetroot borscht, visible beet and cabbage shreds and vegetables in a deep ivory bowl with thin cobalt rim, a neat spoonful of white sour cream in the center and a little fresh dill. No bread on side."
+    },
+    {
+      "id": 17,
+      "folder": "05-chebureki-i-khachapuri",
+      "category": "Чебуреки и хачапури",
+      "name": "Чебурек с сыром",
+      "filename": "17-cheburek-s-syrom.png",
+      "subject": "A freshly fried crescent-shaped cheburek with a thin golden blistered pastry shell and crimped edge, one half cut open clearly showing generous melted white cheese filling, short natural cheese stretch. No herbs or meat filling.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: A freshly fried crescent-shaped cheburek with a thin golden blistered pastry shell and crimped edge, one half cut open clearly showing generous melted white cheese filling, short natural cheese stretch. No herbs or meat filling."
+    },
+    {
+      "id": 18,
+      "folder": "05-chebureki-i-khachapuri",
+      "category": "Чебуреки и хачапури",
+      "name": "Чебурек с курицей",
+      "filename": "18-cheburek-s-kuritsey.png",
+      "subject": "A freshly fried crescent-shaped cheburek with a thin golden blistered pastry shell and crimped edge, cut once revealing juicy finely minced chicken and onion filling, naturally pale cooked meat. No cheese.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: A freshly fried crescent-shaped cheburek with a thin golden blistered pastry shell and crimped edge, cut once revealing juicy finely minced chicken and onion filling, naturally pale cooked meat. No cheese."
+    },
+    {
+      "id": 19,
+      "folder": "05-chebureki-i-khachapuri",
+      "category": "Чебуреки и хачапури",
+      "name": "Чебурек с говядиной и свининой",
+      "filename": "19-cheburek-govyadina-svinina.png",
+      "subject": "A freshly fried crescent-shaped cheburek with a thin golden blistered pastry shell and crimped edge, cut once revealing juicy cooked beef and pork mince with onion, medium brown meat filling. No cheese.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: A freshly fried crescent-shaped cheburek with a thin golden blistered pastry shell and crimped edge, cut once revealing juicy cooked beef and pork mince with onion, medium brown meat filling. No cheese."
+    },
+    {
+      "id": 20,
+      "folder": "05-chebureki-i-khachapuri",
+      "category": "Чебуреки и хачапури",
+      "name": "Чебурек с бараниной",
+      "filename": "20-cheburek-s-baraninoy.png",
+      "subject": "A freshly fried crescent-shaped cheburek with a thin golden blistered pastry shell and crimped edge, cut once revealing moist cooked finely minced lamb and onion filling, slightly coarse rich brown meat. No cheese, no green filling.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: A freshly fried crescent-shaped cheburek with a thin golden blistered pastry shell and crimped edge, cut once revealing moist cooked finely minced lamb and onion filling, slightly coarse rich brown meat. No cheese, no green filling."
+    },
+    {
+      "id": 21,
+      "folder": "05-chebureki-i-khachapuri",
+      "category": "Чебуреки и хачапури",
+      "name": "Хачапури по-аджарски",
+      "filename": "21-khachapuri-po-adzharski.png",
+      "subject": "Adjarian khachapuri, a single freshly baked boat-shaped Georgian bread with golden raised edges, molten suluguni cheese in its open center, a bright intact egg yolk and a small melting pat of butter. Entire boat visible.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Adjarian khachapuri, a single freshly baked boat-shaped Georgian bread with golden raised edges, molten suluguni cheese in its open center, a bright intact egg yolk and a small melting pat of butter. Entire boat visible."
+    },
+    {
+      "id": 22,
+      "folder": "05-chebureki-i-khachapuri",
+      "category": "Чебуреки и хачапури",
+      "name": "Хачапури со шпинатом",
+      "filename": "22-khachapuri-so-shpinatom.png",
+      "subject": "Round Georgian khachapuri bread filled with spinach and white cheese, golden lightly blistered surface, one triangular wedge separated slightly to expose the distinct deep green spinach and melted white cheese filling. No egg yolk, not boat shaped.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Round Georgian khachapuri bread filled with spinach and white cheese, golden lightly blistered surface, one triangular wedge separated slightly to expose the distinct deep green spinach and melted white cheese filling. No egg yolk, not boat shaped."
+    },
+    {
+      "id": 23,
+      "folder": "05-chebureki-i-khachapuri",
+      "category": "Чебуреки и хачапури",
+      "name": "Хачапури по-мегрельски",
+      "filename": "23-khachapuri-po-megrelski.png",
+      "subject": "Megrelian khachapuri, a round Georgian cheese-filled bread topped generously with melted baked suluguni cheese, appetizing golden brown cheese patches, one triangular wedge slightly separated revealing cheese inside. No greens and no egg on top.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Megrelian khachapuri, a round Georgian cheese-filled bread topped generously with melted baked suluguni cheese, appetizing golden brown cheese patches, one triangular wedge slightly separated revealing cheese inside. No greens and no egg on top."
+    },
+    {
+      "id": 24,
+      "folder": "06-goryachie-blyuda",
+      "category": "Горячие блюда",
+      "name": "Котлета по-киевски с картофелем и овощами",
+      "filename": "24-kotleta-po-kievski.png",
+      "subject": "Chicken Kyiv with potato and vegetables: one golden breadcrumb-coated chicken breast roulade cut to show white cooked chicken around melted herb butter, roasted potato wedges and a modest side of roasted carrot and zucchini. Classic Kyiv cutlet, no ground-meat patty.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Chicken Kyiv with potato and vegetables: one golden breadcrumb-coated chicken breast roulade cut to show white cooked chicken around melted herb butter, roasted potato wedges and a modest side of roasted carrot and zucchini. Classic Kyiv cutlet, no ground-meat patty."
+    },
+    {
+      "id": 25,
+      "folder": "06-goryachie-blyuda",
+      "category": "Горячие блюда",
+      "name": "Жаркое из свинины с картофелем",
+      "filename": "25-zharkoe-iz-svininy.png",
+      "subject": "Rustic pork and potato roast: tender browned pork chunks with golden potato chunks, onion and a little carrot in a modest amount of rich glossy meat gravy, small parsley garnish, shallow ceramic bowl. No separate side dishes.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Rustic pork and potato roast: tender browned pork chunks with golden potato chunks, onion and a little carrot in a modest amount of rich glossy meat gravy, small parsley garnish, shallow ceramic bowl. No separate side dishes."
+    },
+    {
+      "id": 26,
+      "folder": "06-goryachie-blyuda",
+      "category": "Горячие блюда",
+      "name": "Дорадо",
+      "filename": "26-dorado.png",
+      "subject": "One whole roasted dorado fish, recognizable silver-golden sea bream with intact head and tail and neatly browned skin, subtle diagonal skin slashes, a single lemon wedge and small herb sprig, on an ivory oval platter with thin cobalt blue rim. No potato side, realistic fish anatomy.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: One whole roasted dorado fish, recognizable silver-golden sea bream with intact head and tail and neatly browned skin, subtle diagonal skin slashes, a single lemon wedge and small herb sprig, on an ivory oval platter with thin cobalt blue rim. No potato side, realistic fish anatomy."
+    },
+    {
+      "id": 27,
+      "folder": "06-goryachie-blyuda",
+      "category": "Горячие блюда",
+      "name": "Жареные креветки с картофелем по-деревенски",
+      "filename": "27-zharenye-krevetki-s-kartofelem.png",
+      "subject": "Pan-fried plump peeled shrimp with tails and rustic potato wedges skin-on, shrimp lightly golden with garlic butter sheen, potatoes crisp and seasoned, a little parsley. Appetizing balanced main-course portion.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Pan-fried plump peeled shrimp with tails and rustic potato wedges skin-on, shrimp lightly golden with garlic butter sheen, potatoes crisp and seasoned, a little parsley. Appetizing balanced main-course portion."
+    },
+    {
+      "id": 28,
+      "folder": "07-sousy",
+      "category": "Соусы",
+      "name": "Сацебели",
+      "filename": "28-satsebeli.png",
+      "subject": "A single small ceramic ramekin of Georgian satsebeli sauce: thick deep red tomato sauce with natural fine herb and spice flecks, smooth glossy surface with a small spoon swirl. No surrounding ingredients or food, sauce is sole subject.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: A single small ceramic ramekin of Georgian satsebeli sauce: thick deep red tomato sauce with natural fine herb and spice flecks, smooth glossy surface with a small spoon swirl. No surrounding ingredients or food, sauce is sole subject."
+    },
+    {
+      "id": 29,
+      "folder": "07-sousy",
+      "category": "Соусы",
+      "name": "Ткемали",
+      "filename": "29-tkemali.png",
+      "subject": "A single small ceramic ramekin of red Georgian tkemali plum sauce: smooth dark reddish plum sauce with fine herb and spice speckles, slightly glossy rich consistency. No surrounding ingredients or food, sauce is sole subject.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: A single small ceramic ramekin of red Georgian tkemali plum sauce: smooth dark reddish plum sauce with fine herb and spice speckles, slightly glossy rich consistency. No surrounding ingredients or food, sauce is sole subject."
+    },
+    {
+      "id": 30,
+      "folder": "07-sousy",
+      "category": "Соусы",
+      "name": "Цахтон",
+      "filename": "30-tsakhton.png",
+      "subject": "A single small ceramic ramekin of tsakhton: thick white sour cream garlic sauce with clearly visible finely chopped fresh green herbs and tiny green pepper flecks, creamy natural texture. No surrounding ingredients or food, sauce is sole subject.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: A single small ceramic ramekin of tsakhton: thick white sour cream garlic sauce with clearly visible finely chopped fresh green herbs and tiny green pepper flecks, creamy natural texture. No surrounding ingredients or food, sauce is sole subject."
+    },
+    {
+      "id": 31,
+      "folder": "07-sousy",
+      "category": "Соусы",
+      "name": "Тартар",
+      "filename": "31-tartar.png",
+      "subject": "A single small ceramic ramekin of tartar sauce, thick pale cream-colored mayonnaise based sauce with fine chopped pickled cucumber, caper and parsley flecks. No raw beef, sauce only, no surrounding ingredients or food.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: A single small ceramic ramekin of tartar sauce, thick pale cream-colored mayonnaise based sauce with fine chopped pickled cucumber, caper and parsley flecks. No raw beef, sauce only, no surrounding ingredients or food."
+    },
+    {
+      "id": 32,
+      "folder": "08-deserty",
+      "category": "Десерты",
+      "name": "Мацони",
+      "filename": "32-matsoni.png",
+      "subject": "Plain matsoni fermented milk dessert, pure white thick smooth cultured yogurt in a small ivory ceramic bowl with thin cobalt rim, gentle natural surface swirl. Absolutely no honey, nuts, fruit, granola or garnish.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Plain matsoni fermented milk dessert, pure white thick smooth cultured yogurt in a small ivory ceramic bowl with thin cobalt rim, gentle natural surface swirl. Absolutely no honey, nuts, fruit, granola or garnish."
+    },
+    {
+      "id": 33,
+      "folder": "08-deserty",
+      "category": "Десерты",
+      "name": "Мацони с мёдом и орехами",
+      "filename": "33-matsoni-s-medom-i-orekhami.png",
+      "subject": "Thick pure white matsoni yogurt in a small ivory bowl with thin cobalt rim, visibly drizzled with golden honey and topped with several natural walnut halves and pieces. No berries or granola.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Thick pure white matsoni yogurt in a small ivory bowl with thin cobalt rim, visibly drizzled with golden honey and topped with several natural walnut halves and pieces. No berries or granola."
+    },
+    {
+      "id": 34,
+      "folder": "08-deserty",
+      "category": "Десерты",
+      "name": "Пончик «Как на набережной»",
+      "filename": "34-ponchik-kak-na-naberezhnoy.png",
+      "subject": "One nostalgic seaside cafe donut: a freshly fried fluffy round ring-shaped golden donut with a clear central hole and a light dusting of powdered sugar. Honest warm bakery texture. No glaze, filling or chocolate.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: One nostalgic seaside cafe donut: a freshly fried fluffy round ring-shaped golden donut with a clear central hole and a light dusting of powdered sugar. Honest warm bakery texture. No glaze, filling or chocolate."
+    },
+    {
+      "id": 35,
+      "folder": "08-deserty",
+      "category": "Десерты",
+      "name": "Пончик с нутеллой",
+      "filename": "35-ponchik-s-nutelloy.png",
+      "subject": "One plump freshly fried round filled donut with powdered sugar, partly cut open to show a generous silky chocolate hazelnut spread filling and airy interior. No jar, no brand packaging, no text. Chocolate filling visibly inside.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: One plump freshly fried round filled donut with powdered sugar, partly cut open to show a generous silky chocolate hazelnut spread filling and airy interior. No jar, no brand packaging, no text. Chocolate filling visibly inside."
+    },
+    {
+      "id": 36,
+      "folder": "08-deserty",
+      "category": "Десерты",
+      "name": "Медовик",
+      "filename": "36-medovik.png",
+      "subject": "One triangular slice of traditional medovik honey layer cake, many thin golden honey biscuit layers alternating with pale sour cream filling, fine golden crumbs on top and sides. No berries or fancy decoration.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: One triangular slice of traditional medovik honey layer cake, many thin golden honey biscuit layers alternating with pale sour cream filling, fine golden crumbs on top and sides. No berries or fancy decoration."
+    },
+    {
+      "id": 37,
+      "folder": "08-deserty",
+      "category": "Десерты",
+      "name": "Наполеон",
+      "filename": "37-napoleon.png",
+      "subject": "One rectangular portion of Napoleon cake, many crisp flaky puff pastry layers alternating with pale vanilla custard, delicate pastry crumbs on top, recognizable fine flaky texture. No fruit or icing.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: One rectangular portion of Napoleon cake, many crisp flaky puff pastry layers alternating with pale vanilla custard, delicate pastry crumbs on top, recognizable fine flaky texture. No fruit or icing."
+    },
+    {
+      "id": 38,
+      "folder": "08-deserty",
+      "category": "Десерты",
+      "name": "Шоколадный фондан",
+      "filename": "38-shokoladny-fondan.png",
+      "subject": "One small dark chocolate fondant cake opened at the front so rich molten chocolate flows gently onto the plate, baked matte outer crust, glossy liquid center. No ice cream side, no berries, no extra sauce decoration.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: One small dark chocolate fondant cake opened at the front so rich molten chocolate flows gently onto the plate, baked matte outer crust, glossy liquid center. No ice cream side, no berries, no extra sauce decoration."
+    },
+    {
+      "id": 39,
+      "folder": "08-deserty",
+      "category": "Десерты",
+      "name": "Варенье из вишни",
+      "filename": "39-varenye-vishnya.png",
+      "subject": "A small ivory ceramic dessert bowl with thin cobalt rim filled with cherry jam: glossy whole pitted dark red cherries in deep ruby syrup, visible fruit shapes. No bread, no jars, no labels.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: A small ivory ceramic dessert bowl with thin cobalt rim filled with cherry jam: glossy whole pitted dark red cherries in deep ruby syrup, visible fruit shapes. No bread, no jars, no labels."
+    },
+    {
+      "id": 40,
+      "folder": "08-deserty",
+      "category": "Десерты",
+      "name": "Варенье из белой черешни",
+      "filename": "40-varenye-belaya-chereshnya.png",
+      "subject": "A small ivory ceramic dessert bowl with thin cobalt rim filled with white sweet cherry preserve: whole pale golden translucent cherries in clear amber syrup. Fruit distinctly light yellow golden, not red. No jars or labels.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: A small ivory ceramic dessert bowl with thin cobalt rim filled with white sweet cherry preserve: whole pale golden translucent cherries in clear amber syrup. Fruit distinctly light yellow golden, not red. No jars or labels."
+    },
+    {
+      "id": 41,
+      "folder": "08-deserty",
+      "category": "Десерты",
+      "name": "Варенье из инжира",
+      "filename": "41-varenye-inzhir.png",
+      "subject": "A small ivory ceramic dessert bowl with thin cobalt rim filled with fig preserve: small whole cooked figs and one split fig showing its tiny seeded interior, rich amber-brown glossy syrup. No jars or labels.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: A small ivory ceramic dessert bowl with thin cobalt rim filled with fig preserve: small whole cooked figs and one split fig showing its tiny seeded interior, rich amber-brown glossy syrup. No jars or labels."
+    },
+    {
+      "id": 42,
+      "folder": "08-deserty",
+      "category": "Десерты",
+      "name": "Варенье из грецкого ореха",
+      "filename": "42-varenye-gretsky-orekh.png",
+      "subject": "A small ivory ceramic dessert bowl with thin cobalt rim filled with traditional whole young green walnut preserve: several whole dark brown almost black oval preserved immature walnuts in dark translucent amber syrup, one cut in half showing the soft preserved interior. NOT loose dry walnut kernels, NOT granola. No jars or labels.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: A small ivory ceramic dessert bowl with thin cobalt rim filled with traditional whole young green walnut preserve: several whole dark brown almost black oval preserved immature walnuts in dark translucent amber syrup, one cut in half showing the soft preserved interior. NOT loose dry walnut kernels, NOT granola. No jars or labels."
+    },
+    {
+      "id": 43,
+      "folder": "08-deserty",
+      "category": "Десерты",
+      "name": "Мороженое ванильное",
+      "filename": "43-morozhenoe-vanilnoe.png",
+      "subject": "Two scoops of vanilla ice cream in a small ivory ceramic dessert bowl with thin cobalt rim, natural pale ivory color with tiny vanilla flecks, delicate freshly scooped ridges and just a little melt. No cone, toppings, fruit or cookies.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Two scoops of vanilla ice cream in a small ivory ceramic dessert bowl with thin cobalt rim, natural pale ivory color with tiny vanilla flecks, delicate freshly scooped ridges and just a little melt. No cone, toppings, fruit or cookies."
+    },
+    {
+      "id": 44,
+      "folder": "08-deserty",
+      "category": "Десерты",
+      "name": "Мороженое клубничное",
+      "filename": "44-morozhenoe-klubnichnoe.png",
+      "subject": "Two scoops of strawberry ice cream in a small ivory ceramic dessert bowl with thin cobalt rim, natural soft pastel pink with tiny strawberry flecks, freshly scooped ridges and just a little melt. No cone, toppings, fruit or cookies.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Two scoops of strawberry ice cream in a small ivory ceramic dessert bowl with thin cobalt rim, natural soft pastel pink with tiny strawberry flecks, freshly scooped ridges and just a little melt. No cone, toppings, fruit or cookies."
+    },
+    {
+      "id": 45,
+      "folder": "08-deserty",
+      "category": "Десерты",
+      "name": "Мороженое шоколадное",
+      "filename": "45-morozhenoe-shokoladnoe.png",
+      "subject": "Two scoops of chocolate ice cream in a small ivory ceramic dessert bowl with thin cobalt rim, rich natural cocoa brown, freshly scooped ridges and just a little melt. No cone, toppings, fruit or cookies.",
+      "prompt": "Use case: photorealistic-natural. Asset type: individual restaurant menu product photograph for Cafe Yalta website. Generate ONE appetizing realistic food photograph, landscape 4:3 composition. Matching series art direction: warm ivory matte ceramic plate or bowl with a single thin cobalt-blue rim, plain warm light ivory limestone tabletop, soft natural daylight from upper left, subtle true shadows, clean southern home-cooking cafe atmosphere. Camera at a 45-degree elevated dining angle, vessel fully visible and centered with ample 12% breathing room so the image can crop square; food occupies most of the plate. Sharp natural edible textures, realistic colors, professionally composed but honest casual cafe presentation. No text, no captions, no logo, no price, no watermark, no split panels, no collage, no hands, no cutlery, no extra side dishes, no scattered decoration. Opaque background.\nSubject: Two scoops of chocolate ice cream in a small ivory ceramic dessert bowl with thin cobalt rim, rich natural cocoa brown, freshly scooped ridges and just a little melt. No cone, toppings, fruit or cookies."
+    }
+  ]
+}

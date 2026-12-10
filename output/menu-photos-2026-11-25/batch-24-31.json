@@ -1,0 +1,50 @@
+[
+  {
+    "id": 24,
+    "name": "Котлета по-киевски с картофелем и овощами",
+    "path": "C:\\CafeYalta\\output\\menu-photos-2026-11-25\\06-goryachie-blyuda\\24-kotleta-po-kievski.png",
+    "status": "complete"
+  },
+  {
+    "id": 25,
+    "name": "Жаркое из свинины с картофелем",
+    "path": "C:\\CafeYalta\\output\\menu-photos-2026-11-25\\06-goryachie-blyuda\\25-zharkoe-iz-svininy.png",
+    "status": "complete"
+  },
+  {
+    "id": 26,
+    "name": "Дорадо",
+    "path": "C:\\CafeYalta\\output\\menu-photos-2026-11-25\\06-goryachie-blyuda\\26-dorado.png",
+    "status": "complete"
+  },
+  {
+    "id": 27,
+    "name": "Жареные креветки с картофелем по-деревенски",
+    "path": "C:\\CafeYalta\\output\\menu-photos-2026-11-25\\06-goryachie-blyuda\\27-zharenye-krevetki-s-kartofelem.png",
+    "status": "complete"
+  },
+  {
+    "id": 28,
+    "name": "Сацебели",
+    "path": "C:\\CafeYalta\\output\\menu-photos-2026-11-25\\07-sousy\\28-satsebeli.png",
+    "status": "complete"
+  },
+  {
+    "id": 29,
+    "name": "Ткемали",
+    "path": "C:\\CafeYalta\\output\\menu-photos-2026-11-25\\07-sousy\\29-tkemali.png",
+    "status": "complete"
+  },
+  {
+    "id": 30,
+    "name": "Цахтон",
+    "path": "C:\\CafeYalta\\output\\menu-photos-2026-11-25\\07-sousy\\30-tsakhton.png",
+    "status": "complete"
+  },
+  {
+    "id": 31,
+    "name": "Тартар",
+    "path": "C:\\CafeYalta\\output\\menu-photos-2026-11-25\\07-sousy\\31-tartar.png",
+    "status": "complete"
+  }
+]
